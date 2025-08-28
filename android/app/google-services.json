@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "OBFUSCATED",
+    "project_id": "OBFUSCATED",
+    "storage_bucket": "OBFUSCATED"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "OBFUSCATED",
+        "android_client_info": {
+          "package_name": "com.example.moza"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "OBFUSCATED",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "OBFUSCATED"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "OBFUSCATED",
+              "client_type": 3
+            },
+            {
+              "client_id": "OBFUSCATED",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.moza"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
